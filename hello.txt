@@ -1,1 +1,0 @@
-hello worldcd MyFirstProject this is my second project
