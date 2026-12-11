@@ -1,2 +1,2 @@
-demo project comment 1
-demo project comment 2
+demo project commit 1
+demo project commit 2
